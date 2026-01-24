@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+crash.log
+*.log
+
+# Uploads / user-generated files
+uploads/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Optional: build output (if you add one later)
+dist/
+build/
